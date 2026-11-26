@@ -1,0 +1,15 @@
+[2026-11-26 13:09:48] Hostname changed to cyphervigil-vm
+[2026-11-26 13:09:56] IP address set to 192.168.1.50
+[2026-11-26 13:10:23] Attack succeeded: Penetration attempt
+[2026-11-26 13:10:32] Attack succeeded: Port scan detected
+[2026-11-26 13:10:41] Attack succeeded: Brute force login attempt
+[2026-11-26 13:10:51] Attack succeeded: Malware upload attempt on FTP
+[2026-11-26 13:10:59] Attack succeeded: DDoS on HTTP service
+[2026-11-26 13:11:07] ssh service stopped
+[2026-11-26 13:11:16] http service stopped
+[2026-11-26 13:11:25] ftp service stopped
+[2026-11-26 13:11:31] Firewall active
+[2026-11-26 13:11:53] http service started
+[2026-11-26 13:12:02] ftp service stopped
+[2026-11-26 13:12:09] Firewall active
+[2026-11-26 13:12:14] Quiz mode completed with score: 35
